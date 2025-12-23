@@ -35,6 +35,7 @@ Am obținut mai multe diplome și medalii la diferite olimpiade, concursuri și 
 Deși am realizat mai multe proiecte de-a lungul timpului, unele dintre ele nu au mai fost actualizate iar unele nu au ajuns încă în stadiul de producție. Totuși, unele dintre proiectele mele sunt:
 * **ArtWall:** Este o platformă anonimă realizată cu scopul de a-ți dezvălui proiectele și arta în mod public fără a fi criticat.
 * **HelixCare Technologies:** Este un proiect încă în stadiul de dezvoltare care ar permite echipelor Salvamont să utilizeze dronele HelixCare pentru recuperarea persoanelor aflate în pericol în zonele montane greu accesibile, utilizând AI, ML, și tehnologii de ultimă oră.
+
 Mai multe proiecte vor fi listate pe măsură ce finalizez și lansez proiectele la care lucrez deja.
 
 # Interese și Pasiuni 💻
